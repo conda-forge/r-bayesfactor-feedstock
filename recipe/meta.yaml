@@ -3,7 +3,7 @@
 
 package:
   name: r-bayesfactor
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: becd30201d6ce57dc1fd742e17881c09a253d5c7ee4c1b5b7b6cae8496326213
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
